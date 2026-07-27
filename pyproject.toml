@@ -21,7 +21,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "mcp>=1.6,<2.0",
+    "mcp>=1.28.1,<2.0",
     "clickhouse-connect>=0.7,<1",
     "pydantic>=2.6,<3",
     "python-dotenv>=1.0,<2",
@@ -29,10 +29,10 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=9.0.3,<10",
+    "pytest>=9.1.1,<10",
     "pytest-asyncio>=0.23,<2",
     "pytest-cov>=5.0,<8",
-    "ruff>=0.6,<1",
+    "ruff>=0.16.0,<1",
     "mypy>=1.10,<2",
     "bandit>=1.7,<2",
     # pip is a build-time tool (not a runtime import); pinned to clear known
@@ -47,9 +47,9 @@ dev = [
     #     GHSA-6v7p-g79w-8964.
     "pydantic-settings>=2.14.2",
     "msgpack>=1.2.1",
-    "pre-commit>=3.7,<5",
+    "pre-commit>=4.6.1,<5",
     "detect-secrets>=1.5,<2",
-    "hypothesis>=6.130,<7",
+    "hypothesis>=6.161.5,<7",
 ]
 
 [project.scripts]
